@@ -1,5 +1,18 @@
 const projectsData = [
   {
+    title: 'Cool UP: Beat the Heat this El Niño',
+    description: `Cool UP is a participatory mapping initiative that aims to identify and map heat-relief spaces, such as shaded areas, drinking water stations, and cooling facilities, using OpenStreetMap. It promotes community engagement and open geospatial data to support heat resilience and climate change adaptation.`,
+    imgSrc: '/static/images/CoolUP.jpg',
+    href: 'https://upri-noah.github.io/cool-UP/',
+  },
+  {
+    title: 'MAPAGBANTAY (Dengue Watch)',
+    description: `MAPAGBANTAY is a community-based mapping initiative that engages students and volunteers in identifying and mapping potential mosquito breeding sites to support dengue prevention. It integrates participatory mapping, mobile data collection, and spatial analysis to strengthen community awareness and public health preparedness.`,
+    imgSrc: '/static/images/MAPAGBANTAY.jpg',
+    href:
+      'https://resilience.up.edu.ph/upri-youthmappers-conducts-mapagbantay-an-open-mapping-campaign-for-dengue-prevention-in-up-diliman/',
+  },
+  {
     title: 'Chasing Waterways',
     description: `#ChasingWaterways is an open mapping initiative of the UP Resilience Institute YouthMappers, in collaboration with OpenStreetMap Philippines and the UP NOAH Center, that aims to improve the mapping and documentation of waterways in Quezon City using OpenStreetMap to support flood risk assessment and disaster resilience.`,
     imgSrc: '/static/images/ChasingWW.jpg',
