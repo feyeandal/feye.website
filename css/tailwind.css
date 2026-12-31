@@ -36,12 +36,16 @@ html {
   background: transparent !important;
 }
 
-.prose img,
-.prose p img {
-  display: block !important;
-  max-height: 500px;
-  width: auto !important;
-  max-width: 100%;
-  margin-left: auto !important;
-  margin-right: auto !important;
+.prose .post-image {
+  text-align: center;
+  margin-top: 2em;
+  margin-bottom: 0.25em;
+}
+
+.prose center {
+  display: block;
+  margin-top: 0;
+  margin-bottom: 2em;
+  font-size: 0.9em;
+  color: #6b7280;
 }
