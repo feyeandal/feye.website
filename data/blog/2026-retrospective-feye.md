@@ -31,7 +31,7 @@ As much as I love what I do, I am learning that I want to be known for more than
 
 I want to travel, discover new places, eat good food, read more books, take photographs, and have long conversations with people I love. I want weekends that are not always accounted for and mornings when I do not immediately think about deadlines.
 
-![batalert-feye](/static/images/pikol.jpg)
+![pikol](/static/images/pikol.JPG)
 
 <center>_Making time for play and good company._</center>
 
