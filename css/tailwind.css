@@ -35,3 +35,13 @@ html {
   padding: 0 !important;
   background: transparent !important;
 }
+
+.prose img,
+.prose p img {
+  display: block !important;
+  max-height: 500px;
+  width: auto !important;
+  max-width: 100%;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}

@@ -19,8 +19,7 @@ Between my work at UP, ADB, and the mapping community, I found myself constantly
 
 Leadership has taught me that being capable of doing something does not necessarily mean I have to do everything myself. I am still learning how to delegate, trust people, and recognize when I have given enough.
 
-![batalert-feye](/static/images/feye-batalert.jpg)
-
+<center>![batalert-feye](/static/images/feye-batalert.jpg)</center>
 <center>_Doing work that continues to challenge and inspire me._</center>
 
 Sometimes, in the middle of pursuing the next opportunity, I forget that many of the things I have now were once things I could only aspire to have. That realization alone makes me incredibly grateful.
@@ -31,13 +30,13 @@ As much as I love what I do, I am learning that I want to be known for more than
 
 I want to travel, discover new places, eat good food, read more books, take photographs, and have long conversations with people I love. I want weekends that are not always accounted for and mornings when I do not immediately think about deadlines.
 
-![pikol](/static/images/pikol.JPG)
+<center>![pikol](/static/images/pikol.JPG)</center>
 
 <center>_Making time for play and good company._</center>
 
 I am glad I made time for some of those things this year. From trips to Japan and Siargao to ending the year wandering around Shanghai, I allowed myself moments of curiosity, enjoyment, and rest.
 
-![shanghai-2026](/static/images/shanghai-2026.jpg)
+<center>![shanghai-2026](/static/images/shanghai-2026.jpg)</center>
 
 <center>_Ending the year somewhere unfamiliar, simply enjoying being there._</center>
 
@@ -49,7 +48,7 @@ This year also made me reflect on the kind of relationships I want to nurture.
 
 I have always been someone who enjoys giving, making arrangements, showing up, and taking care of people. But I am learning to appreciate being on the receiving end of those things, too.
 
-![birthday-2026](/static/images/birthday-2026.JPG)
+<center>![birthday-2026](/static/images/birthday-2026.JPG)</center>
 
 <center>_Another year older, with so much to be grateful for._</center>
 
@@ -69,7 +68,7 @@ Not every interest needs to become a project. Not every free hour needs to be pr
 
 Some things are worth doing simply because they make me happy.
 
-![siargao](/static/images/siargao.JPG)
+<center>![siargao](/static/images/siargao.JPG)</center>
 
 <center>A little escape from the usual pace of life.</center>
 
