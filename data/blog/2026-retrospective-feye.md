@@ -69,7 +69,7 @@ Not every interest needs to become a project. Not every free hour needs to be pr
 
 Some things are worth doing simply because they make me happy.
 
-![siargao](/static/images/siargao.jpg)
+![siargao](/static/images/siargao.JPG)
 
 <center>A little escape from the usual pace of life.</center>
 
